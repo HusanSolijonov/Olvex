@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OLVEX Admin</title><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css"></head><body>
+<aside><a class="logo" href="index.html">OL<b>VEX</b></a>
+ <button class="on" data-s="dash">📊 Statistika</button><button data-s="prod">📦 Mahsulotlar</button><button data-s="cat">🗂️ Kategoriyalar</button><button data-s="ord">🧾 Buyurtmalar</button>
+ <a href="index.html">← Do'konga qaytish</a></aside>
+<main>
+<section id="dash" class="on"><h2>Umumiy statistika</h2><div class="stats" id="stats"></div><h2>So'nggi buyurtmalar</h2><div class="tw"><table id="lastOrd"></table></div></section>
+<section id="prod"><h2>Mahsulotlar</h2>
+ <form class="f" id="pf"><input type="hidden" name="id"><input name="title" placeholder="Mahsulot nomi" required><select name="cat" id="pcat"></select>
+  <input name="price" type="number" min="1" placeholder="Narxi" required><input name="old" type="number" min="1" placeholder="Eski narxi" required>
+  <input name="emoji" placeholder="Emoji belgi (masalan 🎧)"><input name="img" placeholder="Rasm havolasi (ixtiyoriy)">
+  <textarea name="desc" rows="2" placeholder="Tavsif"></textarea>
+  <button class="btn" id="psave">Mahsulot qo'shish</button><button type="button" class="btn ghost" id="pcancel">Bekor qilish</button></form>
+ <div class="tw"><table id="ptab"></table></div><button class="btn ghost" id="reset">Demo mahsulotlarni tiklash</button></section>
+<section id="cat"><h2>Kategoriyalar</h2>
+ <form class="f" id="cf"><input name="name" placeholder="Kategoriya nomi" required><input name="icon" placeholder="Emoji belgi" required><button class="btn">Kategoriya qo'shish</button></form>
+ <div class="tw"><table id="ctab"></table></div></section>
+<section id="ord"><h2>Buyurtmalar</h2><div class="tw"><table id="otab"></table></div></section>
+</main>
+<script src="data.js"></script>
+<script src="admin.js"></script></body></html>

@@ -1,0 +1,11 @@
+body{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+aside{background:var(--n);color:#fff;padding:20px;position:sticky;top:0;height:100vh}aside .logo{color:#fff;margin-bottom:24px}
+aside button{display:block;width:100%;text-align:left;color:#cfcde0;padding:10px 12px;border-radius:10px;margin-bottom:4px}aside button.on,aside button:hover{background:var(--p);color:#fff}
+aside a{color:#9b98b5;font-size:13px;display:block;margin-top:16px}
+main{padding:28px;min-width:0}section{display:none}section.on{display:block}main h2{margin-top:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px}.stat{background:#fff;border:1px solid var(--b);border-radius:var(--r);padding:18px}.stat b{font-size:26px;display:block}.stat small{color:var(--m)}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--b);border-radius:var(--r);margin-bottom:20px}.tw td,.tw th{padding:10px 14px;text-align:left;border-bottom:1px solid var(--b);font-size:14px;width:auto}
+form.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;background:#fff;border:1px solid var(--b);border-radius:var(--r);padding:16px;margin-bottom:20px}
+form.f input,form.f select,form.f textarea{padding:10px;border:1px solid var(--b);border-radius:10px;font:inherit}form.f textarea{grid-column:1/-1}
+.sm{padding:5px 12px;border-radius:8px;background:var(--bg);margin-right:4px}.sm.del{color:#d6285a}
+@media(max-width:768px){body{grid-template-columns:1fr}aside{position:static;height:auto;display:flex;flex-wrap:wrap;gap:4px}aside .logo{width:100%;margin-bottom:8px}aside button{width:auto}.stats{grid-template-columns:1fr 1fr}main{padding:14px}}

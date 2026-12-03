@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>OLVEX — Onlayn savdo markazi</title>
+
+    <script>
+        try {
+            if (localStorage.getItem("olvex_theme") == "dark") {
+                document.documentElement.dataset.theme = "dark";
+            }
+        } catch (e) {}
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="loader" aria-hidden="true">
+        <div class="lg">OL<b>VEX</b></div>
+        <div class="ld">
+            <i></i>
+        </div>
+    </div>
+
+    <header class="hdr">
+        <div class="wrap hrow">
+
+            <a class="logo" href="#" data-go="home">
+                OL<b>VEX</b>
+            </a>
+
+            <button class="loc" id="loc">
+                📍 <span id="city">Toshkent</span>
+            </button>
+
+            <form class="search" id="sf">
+                <input
+                    id="q"
+                    placeholder="OLVEX'dan mahsulot qidiring"
+                    autocomplete="off"
+                >
+                <button>Qidirish</button>
+            </form>
+
+            <nav class="acts">
+
+                <button id="themeBtn" aria-label="Rejimni almashtirish">
+                    🌙<span>Rejim</span>
+                </button>
+
+                <button data-open="user" id="userBtn">
+                    👤<span>Kirish</span>
+                </button>
+
+                <button data-open="favs">
+                    ♡<span>Sevimlilar</span>
+                    <i id="favN">0</i>
+                </button>
+
+                <button data-open="cart">
+                    🛒<span>Savat</span>
+                    <i id="cartN">0</i>
+                </button>
+
+            </nav>
+        </div>
+
+        <div class="wrap navrow" id="nav"></div>
+    </header>
+
+    <main class="wrap">
+
+        <section class="hero" id="hero"></section>
+
+        <h2 class="rv">Kategoriyalar</h2>
+
+        <div class="cats" id="cats"></div>
+
+        <div id="secs"></div>
+
+        <div id="recent"></div>
+
+        <h2 id="shop" class="rv">
+            Barcha mahsulotlar
+        </h2>
+
+        <div class="bar">
+
+            <select id="catSel"></select>
+
+            <select id="sort">
+                <option value="pop">Mashhur</option>
+                <option value="asc">Narx: arzondan qimmatga</option>
+                <option value="desc">Narx: qimmatdan arzonga</option>
+            </select>
+
+            <input
+                id="min"
+                type="number"
+                min="0"
+                placeholder="Minimal narx"
+            >
+
+            <input
+                id="max"
+                type="number"
+                min="0"
+                placeholder="Maksimal narx"
+            >
+
+            <label class="chk">
+                <input type="checkbox" id="offOnly">
+                Chegirma 30%+
+            </label>
+
+            <button class="btn ghost" id="clear">
+                Tozalash
+            </button>
+
+            <span id="count"></span>
+
+        </div>
+
+        <div class="grid" id="grid"></div>
+
+    </main>
+
+    <section class="wrap">
+
+        <h2 class="rv">OLVEX raqamlarda</h2>
+
+        <div class="stt">
+
+            <div>
+                <b data-count="50000" data-suf="+">0</b>
+                <span>mahsulot</span>
+            </div>
+
+            <div>
+                <b data-count="120000" data-suf="+">0</b>
+                <span>xaridor</span>
+            </div>
+
+            <div>
+                <b data-count="14">0</b>
+                <span>shaharga yetkazish</span>
+            </div>
+
+            <div>
+                <b data-count="98" data-suf="%">0</b>
+                <span>mamnun mijozlar</span>
+            </div>
+
+        </div>
+
+        <h2 class="rv">OLVEX haqida</h2>
+
+        <div class="ab">
+
+            <div>
+                <b>🚚 Tez yetkazish</b>
+                <p>Toshkent bo'ylab 1–2 kun ichida.</p>
+            </div>
+
+            <div>
+                <b>🛡️ Kafolat</b>
+                <p>Har bir mahsulotga 12 oygacha kafolat.</p>
+            </div>
+
+            <div>
+                <b>↩️ Oson qaytarish</b>
+                <p>14 kun ichida qaytarib bering.</p>
+            </div>
+
+            <div>
+                <b>💳 Qulay to'lov</b>
+                <p>Naqd pul yoki karta orqali.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="wrap fc">
+
+            <div>
+
+                <div class="logo">
+                    OL<b>VEX</b>
+                </div>
+
+                <p>
+                    Premium onlayn savdo markazi.
+                    Minglab mahsulot, bitta joyda.
+                </p>
+
+                <div class="soc">
+
+                    <a href="https://t.me" target="_blank" rel="noopener" aria-label="Telegram">✈️</a>
+
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+
+                    <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">▶️</a>
+
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+
+                </div>
+
+            </div>
+
+            <div>
+                <b>Kompaniya haqida</b>
+                <p>OLVEX — Toshkentda yaratilgan zamonaviy marketplace.</p>
+                <p>Ishonchli sotuvchilar, halol narxlar.</p>
+            </div>
+
+            <div>
+                <b>Xaridorlar uchun</b>
+                <p>Yetkazib berish</p>
+                <p>To'lov usullari</p>
+                <p>Qaytarish shartlari</p>
+            </div>
+
+            <div>
+                <b>Yordam markazi</b>
+                <p>+998 71 200 00 00</p>
+                <p>info@olvex.uz</p>
+                <p>Toshkent · 9:00–21:00</p>
+            </div>
+
+        </div>
+
+        <div class="wrap cp">
+            © 2026 OLVEX. Barcha huquqlar himoyalangan.
+        </div>
+
+    </footer>
+
+    <nav class="bnav">
+
+        <button data-go="home">
+            🏠<span>Bosh sahifa</span>
+        </button>
+
+        <button data-go="cats">
+            🗂️<span>Katalog</span>
+        </button>
+
+        <button data-open="favs">
+            ♡<span>Sevimlilar</span>
+            <i id="favN2">0</i>
+        </button>
+
+        <button data-open="cart">
+            🛒<span>Savat</span>
+            <i id="cartN2">0</i>
+        </button>
+
+        <button data-open="user">
+            👤<span>Profil</span>
+        </button>
+
+    </nav>
+
+    <div class="ov" id="ov">
+        <div class="panel" id="panel"></div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
